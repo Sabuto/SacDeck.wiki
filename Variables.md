@@ -35,3 +35,57 @@
 `£sourcename` = the name of the source
 
 `£sourcekind` = the kind of source (EX: video_mpeg)
+
+**Twitch Events**
+
+***Subscription***
+
+`£message` = the message the user entered on sub
+
+`£userplanname` = the plan name the user used to subscribe to
+
+`£usersubtier` = the tier the user subscribed to
+
+***Gifted Subscription***
+
+`£subgiftedammount` = the ammount of subs gifted
+
+`£subgiftedlifetimeammount` = the total ammount of subs gifted to from the user
+
+`£usersubtier` = the tier of the gifted subs
+
+`£isannonymous` = whether or not the gifted subs is anonymous
+
+`£usersubplanname` = the plan name of the gifted subs
+
+`£usersubmonthsgifted` = how many months the gifted sub is for
+
+***Channel Point Redemption***
+
+`£rewardname` = the name of the reward on twitch
+
+`£rewardscost` = the ammount the reward cost
+
+`£message` = the user message from the reward if it exists
+
+***Bits***
+
+`£bitsamount` = the ammount of the bits given
+
+`£bitslifetimeamount` = the total ammount of bits the user has given to the channel
+
+`£messagenocheeremotes` = plain text message from the user
+
+`£message` = plain text message with cheermotes included
+
+***Subscription***
+
+`£message` = a message from the user
+
+`£usersubmonths` = the ammount of months the user has subscribed for
+
+`£userplanname` = the name of the plan being subscribed to
+
+`£usersubtier` = the tier number of the subscription
+
+`£userstreak` = if they are on a streak it will display how many months for
