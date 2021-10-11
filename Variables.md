@@ -1,91 +1,97 @@
-**Global Variables**
+Below you will find all of the Variables that can be used in SacDeck. They can be used in  **most** text boxes you can see.
 
-`£dayoftheweek` = Returns the current day
+* [Global](https://github.com/Sabuto/SacDeck/wiki/Variables#global)
+* [Obs Events](https://github.com/Sabuto/SacDeck/wiki/Variables#obs)
+* [Obs Events](https://github.com/Sabuto/SacDeck/wiki/Variables#twitch)
 
-`£datetime` = the current date & time (EX: 10/7/2021 1:45 PM)
+# Global
 
-`£dateyear` = The current year (EX: 2021)
+* `£dayoftheweek` = Returns the current day
 
-`£datemonth` = The current month (EX: 10)
+* `£datetime` = the current date & time (EX: 10/7/2021 1:45 PM)
 
-`£dateday` = The current day (EX: 07)
+* `£dateyear` = The current year (EX: 2021)
 
-`£date` = The current date (EX: 10/7/2021)
+* `£datemonth` = The current month (EX: 10)
 
-`£timedigits` = The current time in military format with digits only (EX: 1345)
+* `£dateday` = The current day (EX: 07)
 
-`£timehour` = The current hour (EX: 01)
+* `£date` = The current date (EX: 10/7/2021)
 
-`£timeminute` = The current minute (EX: 45)
+* `£timedigits` = The current time in military format with digits only (EX: 1345)
 
-`£time` = The current time (EX: 1:45 PM)
+* `£timehour` = The current hour (EX: 01)
 
-`£linebreak` = A new line
+* `£timeminute` = The current minute (EX: 45)
 
-`£streamcurrentscene` = Current Obs Scene (If connected to obs)
+* `£time` = The current time (EX: 1:45 PM)
 
-**Obs Events**
+* `£linebreak` = A new line
 
-***Change Scene***
+* `£streamcurrentscene` = Current Obs Scene (If connected to obs)
 
-`£scenename` = the scene that was switched to
+# Obs
 
-***On Media Paused | On Media Started | On Media Stopped***
+### Change Scene
 
-`£sourcename` = the name of the source
+* `£scenename` = the scene that was switched to
 
-`£sourcekind` = the kind of source (EX: video_mpeg)
+### On Media Paused | On Media Started | On Media Stopped
 
-**Twitch Events**
+* `£sourcename` = the name of the source
 
-***Subscription***
+* `£sourcekind` = the kind of source (EX: video_mpeg)
 
-`£message` = the message the user entered on sub
+# Twitch
 
-`£userplanname` = the plan name the user used to subscribe to
+### Subscription
 
-`£usersubtier` = the tier the user subscribed to
+* `£message` = the message the user entered on sub
 
-***Gifted Subscription***
+* `£userplanname` = the plan name the user used to subscribe to
 
-`£subgiftedammount` = the ammount of subs gifted
+* `£usersubtier` = the tier the user subscribed to
 
-`£subgiftedlifetimeammount` = the total ammount of subs gifted to from the user
+### Gifted Subscription
 
-`£usersubtier` = the tier of the gifted subs
+* `£subgiftedammount` = the ammount of subs gifted
 
-`£isannonymous` = whether or not the gifted subs is anonymous
+* `£subgiftedlifetimeammount` = the total ammount of subs gifted to from the user
 
-`£usersubplanname` = the plan name of the gifted subs
+* `£usersubtier` = the tier of the gifted subs
 
-`£usersubmonthsgifted` = how many months the gifted sub is for
+* `£isannonymous` = whether or not the gifted subs is anonymous
 
-***Channel Point Redemption***
+* `£usersubplanname` = the plan name of the gifted subs
 
-`£rewardname` = the name of the reward on twitch
+* `£usersubmonthsgifted` = how many months the gifted sub is for
 
-`£rewardscost` = the ammount the reward cost
+### Channel Point Redemption
 
-`£message` = the user message from the reward if it exists
+* `£rewardname` = the name of the reward on twitch
 
-***Bits***
+* `£rewardscost` = the ammount the reward cost
 
-`£bitsamount` = the ammount of the bits given
+* `£message` = the user message from the reward if it exists
 
-`£bitslifetimeamount` = the total ammount of bits the user has given to the channel
+### Bits
 
-`£messagenocheeremotes` = plain text message from the user
+* `£bitsamount` = the ammount of the bits given
 
-`£message` = plain text message with cheermotes included
+* `£bitslifetimeamount` = the total ammount of bits the user has given to the channel
 
-***Subscription***
+* `£messagenocheeremotes` = plain text message from the user
 
-`£message` = a message from the user
+* `£message` = plain text message with cheermotes included
 
-`£usersubmonths` = the ammount of months the user has subscribed for
+### Subscription
 
-`£userplanname` = the name of the plan being subscribed to
+* `£message` = a message from the user
 
-`£usersubtier` = the tier number of the subscription
+* `£usersubmonths` = the ammount of months the user has subscribed for
 
-`£userstreak` = if they are on a streak it will display how many months for
+* `£userplanname` = the name of the plan being subscribed to
+
+* `£usersubtier` = the tier number of the subscription
+
+* `£userstreak` = if they are on a streak it will display how many months for
