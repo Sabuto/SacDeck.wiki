@@ -42,7 +42,7 @@ All responses have a basic format of:
 * `Code` - A code for a message. 200 - Success, 1007 - Invalid Parameter type
 * `Data` - The data from the event which will be outlined below.
 
-### Obs Events
+## Obs Events
 
 ### Scene Changed
 ```json
