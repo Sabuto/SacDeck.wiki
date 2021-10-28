@@ -121,3 +121,23 @@ All responses have a basic format of:
 ```
 
 * Unfortunately we dont get any Event Parameters for this event.
+
+### Replay Buffer State Changed
+```json
+    "Data": {
+      "Type":"ReplayBufferStateChanged",
+      "EventParameters": {
+        "type":"`See below`"
+      }
+    }
+```
+
+* `type` - Will either be `started` or `stooped`
+
+### Obs Exit
+```json
+    "Data": {
+      "Type":"ObsStudioExited",
+      "EventParameters": {}
+    }
+```
