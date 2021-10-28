@@ -44,6 +44,9 @@ All responses have a basic format of:
 
 ## Obs Events
 
+* `Type` - The type of obs event
+* `EventParameters` - The parameters sent from the event (can be null)
+
 ### Scene Changed
 ```json
     "Data": {
@@ -51,5 +54,70 @@ All responses have a basic format of:
       "EventParameters": {"scenename":"Big display"}
     }
 ```
-* `Type` - The type of obs event
-* `EventParameters` - scenename: the name of the scene changed to
+
+### Media Started
+```json
+    "Data": {
+      "Type":"MediaStarted",
+      "EventParameters": {
+        "sourcename":"Media Source 2",
+        "sourcekind":"ffmpeg_source"
+      }
+    }
+```
+
+### Media Stopped
+```json
+    "Data": {
+      "Type":"MediaStopped",
+      "EventParameters": {
+        "sourcename":"Media Source 2",
+        "sourcekind":"ffmpeg_source"
+      }
+    }
+```
+
+### Media Paused
+```json
+    "Data": {
+      "Type":"MediaPaused",
+      "EventParameters": {
+        "sourcename":"Media Source 2",
+        "sourcekind":"ffmpeg_source"
+      }
+    }
+```
+
+### Recording State Changed
+```json
+    "Data": {
+      "Type":"RecordingStateChanged",
+      "EventParameters": {
+        "type":"`See below`"
+      }
+    }
+```
+
+* `type` - Will either be `started` or `stooped`
+
+### Streaming State Changed
+```json
+    "Data": {
+      "Type":"StreamingStateChanged",
+      "EventParameters": {
+        "type":"`See below`"
+      }
+    }
+```
+
+* `type` - Will either be `started` or `stooped`
+
+### Profile Changed
+```json
+    "Data": {
+      "Type":"StreamingStateChanged",
+      "EventParameters": {}
+    }
+```
+
+* Unfortunately we dont get any Event Parameters for this event.
