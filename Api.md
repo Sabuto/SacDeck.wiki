@@ -141,3 +141,66 @@ All responses have a basic format of:
       "EventParameters": {}
     }
 ```
+
+## Command Event
+
+There is only one Command event which contains information about the command and actions within that command, each command is a different type therefore will reveal different variables in the event. Please see below as to what each event will send through.
+
+```json
+    "Data": {
+      "Id":"15142387-2237-42a7-ba57-3d4dea57ef6b",
+      "Type":7,
+      "IsEmbedded":false,
+      "GroupName":null,
+      "Triggers":[],
+      "Actions":[{
+        `See below`
+      }],
+      "TriggerString":"None",
+      "EventParameters":null
+    }
+```
+
+* `Id` - The Id of the command
+* `Type` - The type of command
+* `IsEmbedded` - If true this means it is within an if statement or within another command
+* `GroupName` - If the command is in a group this will not be null
+* `Triggers` - If this is a chat command then these will contain all of the chat triggers
+* `Actions` - Will contain data about the actions within the command
+* `TriggerString` - If this is not a channel point command or chat command then this will contain the event to trigger the command
+* `EventParameters` - Will be available at a later date.
+
+## Actions
+
+### Chat
+```json
+    "Data": {
+      "Actions":[{
+        "ChatText": "hello there",
+        "SendAsStreamer": true,
+        "IsWhisper": flase,
+        "WhisperUsername": null
+      }],
+    }
+```
+* `ChatText` - The text that is sent to the chat
+* `SendAsStreamer` - Send as the streamer of bot (at the moment this is always true until the bot functionality is set up)
+* `IsWhisper` - If true will be sent as a whisper
+* `WhisperUsername` - If is whisper then the username to send it to.
+
+### Command
+```json
+    "Data": {
+      "Actions":[{
+        "CommandId": "15142387-2237-42a7-ba57-3d4dea57ef6b",
+        "Arguments": "",
+        "WaitForCommandToFinish": flase,
+        "CommandGroupName": null
+      }],
+    }
+```
+* `CommandId` - Id of the command
+* `Arguments` - Arguments for the command to run
+* `WaitForCommandToFinish` - If true we are waiting for the command to finish before continuing
+* `CommandGroupName` - If the command is in a group this will not be null
+
