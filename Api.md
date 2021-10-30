@@ -23,7 +23,7 @@ All endpoints start with the base address `http://localhost:8457/api/`
 
 # Websocket Api
 
-The websocket Api allows you to get real time events from sacdeck, currently supported events are `obs`, `command`, `twitch`, `service` you may also use `all` to simply register for all of the events. The websocket runs on `ws://localhost:6497/Events` to register for events simply provide it as a query string when connecting i.e `ws://localhost:6497/Events?events=broadcaster` or `ws://localhost:6497/Events?events=obs,twitch`
+The websocket Api allows you to get real time events from sacdeck, currently supported events are `obs`, `command`, `twitch`, `service` you may also use `all` to simply register for all of the events. The websocket runs on `ws://localhost:6497/Events` to register for events simply provide it as a query string when connecting i.e `ws://localhost:6497/Events?events=command` or `ws://localhost:6497/Events?events=obs,twitch`
 
 ## Response Types
 
